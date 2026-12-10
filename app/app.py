@@ -9,6 +9,14 @@ scaler = joblib.load("models/scaler_diabetes.joblib")
 st.set_page_config(page_title="Predicción de Diabetes", page_icon="🩺", layout="centered")
 
 
+st.markdown("""
+<style>
+h1 { color: #0F766E; border-bottom: 3px solid #14B8A6; padding-bottom: 0.3rem; }
+[data-testid="stSidebar"] { background-color: #E6F4F1; }
+div.stButton > button { background-color: #0F766E; color: white; border-radius: 8px; border: none; }
+div.stButton > button:hover { background-color: #14B8A6; color: white; }
+</style>
+""", unsafe_allow_html=True)
 st.title("🩺 Predicción de Diabetes")
 st.write("""
 Esta aplicación presenta un modelo predictivo desarrollado a partir del conjunto de datos Pima Indians Diabetes Database, el cual recopila información clínica de mujeres de origen pima en estado de embarazo.
